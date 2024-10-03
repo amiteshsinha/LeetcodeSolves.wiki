@@ -12,11 +12,11 @@ I created the following File Template in Intellij to generate the files automati
 The templates are created in Intellij under Settings > Editor > File and Code Templates
 
 ### For Abstract Parent -
-![img.png](Images/img.png)
+![img.png](https://github.com/amiteshsinha/LeetcodeSolves/blob/master/Images/img.png)
 
 ### For Main Method Class - 
 
-![img_1.png](Images/img_1.png)
+![img_1.png](https://github.com/amiteshsinha/LeetcodeSolves/blob/master/Images/img_1.png)
 
 ### For the readme with the same file name 
  
@@ -27,12 +27,12 @@ Now when you try to solve a new leetcode problem
 - create a package 
 - the option for the template should come up in the menu
 
-![img_2.png](Images/img_2.png)
+![img_2.png](https://github.com/amiteshsinha/LeetcodeSolves/blob/master/Images/img_2.png)
 
 - This will give you the following popup
 
-![img_3.png](Images/img_3.png)
+![img_3.png](https://github.com/amiteshsinha/LeetcodeSolves/blob/master/Images/img_3.png)
 
 - The files are then auto-generated in the package
 
-![img_4.png](Images/img_4.png)
+![img_4.png](https://github.com/amiteshsinha/LeetcodeSolves/blob/master/Images/img_4.png)
